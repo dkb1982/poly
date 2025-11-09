@@ -1,0 +1,84 @@
+# Betfair-Polymarket Arbitrage Bot Configuration
+
+betfair:
+  username: "PLACEHOLDER"
+  password: "PLACEHOLDER"
+  app_key: "PLACEHOLDER"
+  # Cert file path for certificate-based authentication (optional)
+  cert_file: null
+  # Use sandbox mode for testing
+  sandbox: true
+  # Commission rate (default 2%)
+  commission_rate: 0.02
+
+polymarket:
+  # API endpoints
+  api_url: "https://clob.polymarket.com"
+  # Private key for wallet (keep secure!)
+  private_key: "PLACEHOLDER"
+  # Wallet address
+  wallet_address: "PLACEHOLDER"
+  # Chain ID (Polygon mainnet: 137, Mumbai testnet: 80001)
+  chain_id: 137
+  # USDC contract address on Polygon
+  usdc_address: "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174"
+
+trading:
+  # Minimum profit edge required (1% = 0.01)
+  min_edge: 0.01
+  # Maximum position size per market (in base currency)
+  max_position: 1000
+  # Minimum liquidity required on each side
+  min_liquidity: 500
+  # Scan interval in seconds
+  scan_interval: 30
+  # Enable auto-execution (set to false for Phase 1)
+  auto_execute: false
+  # Maximum time before market expiry to trade (in hours)
+  min_time_to_expiry: 2
+
+alerts:
+  # Enable console alerts
+  console: true
+  # Telegram bot configuration
+  telegram:
+    enabled: false
+    bot_token: "PLACEHOLDER"
+    chat_id: "PLACEHOLDER"
+  # Discord webhook configuration
+  discord:
+    enabled: false
+    webhook_url: "PLACEHOLDER"
+  # Email configuration
+  email:
+    enabled: false
+    smtp_server: "smtp.gmail.com"
+    smtp_port: 587
+    from_email: "PLACEHOLDER"
+    to_email: "PLACEHOLDER"
+    password: "PLACEHOLDER"
+
+logging:
+  # Log level: DEBUG, INFO, WARNING, ERROR, CRITICAL
+  level: "INFO"
+  # Log to file
+  file: "logs/arbitrage_bot.log"
+  # Log format
+  format: "[%(asctime)s] %(levelname)s - %(name)s - %(message)s"
+  # Max log file size in MB
+  max_file_size: 10
+  # Number of backup log files to keep
+  backup_count: 5
+
+markets:
+  # Focus on football/soccer only
+  sports:
+    - "football"
+    - "soccer"
+  # Market types to scan
+  market_types:
+    - "MATCH_ODDS"  # Win/Draw/Win
+  # Maximum market name difference tolerance for matching (0-1)
+  name_match_threshold: 0.8
+  # Maximum time difference for matching markets (in hours)
+  time_match_threshold: 6

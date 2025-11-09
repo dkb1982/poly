@@ -1,0 +1,36 @@
+# Betfair API
+betfairlightweight>=2.18.0
+
+# HTTP clients
+requests>=2.31.0
+httpx>=0.25.0
+websockets>=12.0
+
+# Data manipulation
+pandas>=2.1.0
+numpy>=1.24.0
+
+# Configuration
+pyyaml>=6.0.1
+python-dotenv>=1.0.0
+
+# Alerting (optional)
+python-telegram-bot>=20.6
+discord.py>=2.3.2
+
+# Web3 for Polymarket (Polygon)
+web3>=6.11.0
+eth-account>=0.10.0
+
+# Logging and utilities
+colorama>=0.4.6
+python-dateutil>=2.8.2
+pytz>=2023.3
+
+# Testing
+pytest>=7.4.3
+pytest-asyncio>=0.21.1
+pytest-mock>=3.12.0
+
+# API rate limiting
+ratelimit>=2.2.1
